@@ -10,11 +10,10 @@ Over the last century, technology of all kinds has exploded. I chose computer sc
 
 The average person carries a cellphone in their pocket every day and understands nothing about it. We look at these devices as magical boxes that just work. I am afraid of where this mentality will lead us in the near future. More of us need to get curious. More of us need to ask questions about how this technological revolution we are currently living through will affect us and our children.
 
----
-
 ## Learning Roadmap & Repo Structure
 
 | Phase | Directory | Status |
+| :---: | :---: | :---: |
 | 0 | glossary | In progress |
 | 1 | compsci-foundations | In progress | 
 
