@@ -16,6 +16,7 @@ The average person carries a cellphone in their pocket every day and understands
 | :---: | :---: | :---: |
 | 0 | glossary | In progress |
 | 1 | compsci-foundations | In progress | 
+| 2 | cprog | In progress |
 
 ## Current Focus
 * Setting up the repository.
