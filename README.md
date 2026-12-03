@@ -19,4 +19,4 @@ The average person carries a cellphone in their pocket every day and understands
 | 2 | cprog | In progress |
 
 ## Current Focus
-* Setting up the repository.
+* Reading Code: The Hidden Language of Computer Hardware and Software by Charles Petzold. See compsci-foundations/code for notes and progress.
