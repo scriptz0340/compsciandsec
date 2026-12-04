@@ -14,7 +14,6 @@ The average person carries a cellphone in their pocket every day and understands
 
 | Category | Directory | Status |
 | :---: | :---: | :---: |
-| General | glossary | Indefinite |
 | General | notes | Indefinite | 
 | Phase 1 | compsci-foundations | In progress | 
 | Phase 2 | cprog | In progress |
