@@ -24,4 +24,4 @@ The average person carries a cellphone in their pocket every day and understands
 
 
 ## Current Focus
-* Reading Code: The Hidden Language of Computer Hardware and Software by Charles Petzold. See compsci-foundations/code for notes and progress.
+* Reading Code: The Hidden Language of Computer Hardware and Software by Charles Petzold and watching Crash Course Computer Science video series. See compsci-foundations/code and compsci-foundations/crash-course for notes and progress.
