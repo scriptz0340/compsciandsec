@@ -8,4 +8,4 @@ Repeated Subtraction:\
 17 - 5 = 12\
 12 - 5 = 7\
 7 - 5 = 2\
-And we can no longer subtract 5.
+We were able to subtract 5 three times and we were left with a remainder of 2.
