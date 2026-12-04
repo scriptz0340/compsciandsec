@@ -18,10 +18,5 @@ The average person carries a cellphone in their pocket every day and understands
 | Phase 1 | compsci-foundations | In progress | 
 | Phase 2 | cprog | In progress |
 
-
-| General |
-| :---: |
-
-
 ## Current Focus
 * Reading Code: The Hidden Language of Computer Hardware and Software by Charles Petzold and watching Crash Course Computer Science video series. See compsci-foundations/code and compsci-foundations/crash-course for notes and progress.
