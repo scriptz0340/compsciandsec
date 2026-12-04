@@ -12,11 +12,17 @@ The average person carries a cellphone in their pocket every day and understands
 
 ## Learning Roadmap & Repo Structure
 
-| Phase | Directory | Status |
+| Category | Directory | Status |
 | :---: | :---: | :---: |
-| 0 | glossary | In progress |
-| 1 | compsci-foundations | In progress | 
-| 2 | cprog | In progress |
+| General | glossary | Indefinite |
+| General | notes | Indefinite | 
+| Phase 1 | compsci-foundations | In progress | 
+| Phase 2 | cprog | In progress |
+
+
+| General |
+| :---: |
+
 
 ## Current Focus
 * Reading Code: The Hidden Language of Computer Hardware and Software by Charles Petzold. See compsci-foundations/code for notes and progress.
